@@ -9,7 +9,8 @@ LABEL build_version="Linuxserver.io version:- ${VERSION} Build-date:- ${BUILD_DA
 LABEL maintainer="thespad"
 
 ENV PYTHONUNBUFFERED=1 \
-    CRYPTOGRAPHY_DONT_BUILD_RUST=1
+    CRYPTOGRAPHY_DONT_BUILD_RUST=1 \
+    PLAYWRIGHT_NODEJS_PATH=/usr/bin/node
 
 RUN \
   apk add --update --no-cache --virtual=build-dependencies \
@@ -50,14 +51,7 @@ RUN \
     pip \
     setuptools && \
   pip install -U --no-cache-dir --find-links https://wheel-index.linuxserver.io/alpine-3.24/ -r /app/changedetection/requirements.txt && \
-  echo "**** install playwright ****" && \
-  PLAYWRIGHT_PY_RELEASE=$(curl -sX GET "https://api.github.com/repos/microsoft/playwright-python/releases/latest" \
-    | jq -r '.tag_name'); \
-  git clone --depth 1 --branch "${PLAYWRIGHT_PY_RELEASE}" https://github.com/microsoft/playwright-python /tmp/playwright-python && \
-  cd /tmp/playwright-python && \
-  pip install -U --no-cache-dir . && \
-  rm -f /lsiopy/lib/python3.*/site-packages/playwright/driver/node && \
-  ln -s /usr/bin/node /lsiopy/lib/python3.*/site-packages/playwright/driver/ && \
+  pip install -U --no-cache-dir --find-links https://wheel-index.linuxserver.io/alpine-3.24/ playwright && \
   pybabel compile -d /app/changedetection/changedetectionio/translations && \
   printf "Linuxserver.io version: ${VERSION}\nBuild-date: ${BUILD_DATE}" > /build_version && \
   echo "**** cleanup ****" && \
