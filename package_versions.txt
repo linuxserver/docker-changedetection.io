@@ -26,8 +26,8 @@ bash                                5.3.9-r1          apk
 beautifulsoup4                      4.15.0            python                   
 bidict                              0.24.1            python                   
 blinker                             1.9.0             python                   
-boto3                               1.45.1            python                   
-botocore                            1.45.1            python                   
+boto3                               1.45.2            python                   
+botocore                            1.45.2            python                   
 brotli                              1.2.1             python                   
 brotli-libs                         1.2.1-r0          apk                      
 busybox                             1.37.0-r32        apk                      
@@ -41,7 +41,7 @@ catatonit                           0.2.1-r0          apk
 certifi                             2026.11.20        python                   
 cffi                                2.1.1             python                   
 changedetection-api-docs            1.0.0             npm                      
-changedetection-io                  0.71.3            python                   
+changedetection-io                  0.71.4            python                   
 changedetection-io-skin-bookstyle   0.1.2             python                   
 changedetection-io-skin-catppuccin  0.1.4             python                   
 changedetection.io-theme            0.0.3             npm     (+1 duplicate)   
@@ -117,7 +117,7 @@ jaraco-context                      6.1.0             python
 jaraco-functools                    4.4.0             python                   
 jaraco-text                         4.0.0             python                   
 jinja2                              3.1.6             python                   
-jiter                               0.19.0            python                   
+jiter                               0.20.1            python                   
 jmespath                            1.1.0             python                   
 joserfc                             1.8.0             python                   
 jq                                  1.13.0            python                   
@@ -189,7 +189,7 @@ nss                                 3.133-r0          apk
 numpy                               2.5.5             python                   
 oauthlib                            4.0.1             python                   
 oniguruma                           6.9.10-r0         apk                      
-openai                              3.71.0            python                   
+openai                              3.72.0            python                   
 openapi-core                        0.23.1            python                   
 openapi-schema-validator            0.8.1             python                   
 openapi-spec-validator              0.8.5             python                   
@@ -224,7 +224,7 @@ pydantic-settings                   2.16.4            python
 pyee                                16.1.0            python                   
 pygments                            2.21.0            python                   
 pyparsing                           3.3.4             python                   
-pyppeteer-ng                        2.0.0rc16         python                   
+pyppeteer-ng                        2.0.1             python                   
 pyppeteerstealth                    0.0.5             python                   
 pyrdfa3                             3.6.5             python                   
 pysocks                             1.7.1             python                   
@@ -290,7 +290,7 @@ validators                          0.36.0            python
 w3lib                               2.6.0             python                   
 webencodings                        0.6.1             python                   
 websocket-client                    1.9.2             python                   
-websockets                          10.4              python                   
+websockets                          17.4              python                   
 werkzeug                            3.1.9             python                   
 wheel                               0.46.3            python                   
 wsproto                             1.3.2             python                   
